@@ -1,1 +1,1 @@
-www.stripjs.com
+www.stripjs.com 兼容IE7+
